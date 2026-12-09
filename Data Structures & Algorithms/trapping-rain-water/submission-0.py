@@ -16,3 +16,4 @@ class Solution:
                     res += h * w
             stack.append(i)
         return res
+    # 
