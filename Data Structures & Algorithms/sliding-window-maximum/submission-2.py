@@ -9,3 +9,4 @@ class Solution:
                     heapq.heappop(heap)
                 output.append(-heap[0][0])
         return output
+    
