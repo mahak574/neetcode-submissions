@@ -23,3 +23,4 @@ class Solution:
             return 0
 
         return 1 + max(self.maxHeight(root.left), self.maxHeight(root.right))
+    # 
